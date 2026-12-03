@@ -54,7 +54,7 @@ def rules_dart_internal_deps():
 
     http_archive(
         name = "aspect_bazel_lib",
-        sha256 = "f8ea96b0151bf90b0330662cb02361849c642ebd5bbaeed84b361883b267117d",
-        strip_prefix = "bazel-lib-2.7.7",
-        url = "https://github.com/aspect-build/bazel-lib/archive/refs/tags/v2.7.7.tar.gz",
+        sha256 = "6829e4579e3b6532f213be8633aff72b6f6a79171b71b420b3244a798e895c07",
+        strip_prefix = "bazel-lib-3.9.0",
+        url = "https://github.com/aspect-build/bazel-lib/archive/refs/tags/v3.9.0.tar.gz",
     )
